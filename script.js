@@ -2,8 +2,7 @@ const reveals = document.querySelectorAll(".reveal");
 
 const themeToggle = document.querySelector(".theme-toggle");
 const savedTheme = localStorage.getItem("ryda-theme");
-const preferredTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-const initialTheme = savedTheme || preferredTheme;
+const initialTheme = savedTheme || "dark";
 
 function applyTheme(theme) {
   document.documentElement.dataset.theme = theme;
