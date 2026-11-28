@@ -977,6 +977,104 @@ footer {
 .fleet-chart i:nth-child(7) { height: 46%; }
 .fleet-chart i:nth-child(8) { height: 94%; }
 
+.project-preview--sign {
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(ellipse at 50% 45%, rgba(114, 139, 255, 0.3), transparent 52%),
+    linear-gradient(145deg, #182545, #10182f 58%, #222b55);
+}
+
+.sign-translation {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sign-card {
+  width: 128px;
+  min-height: 132px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 14px;
+  border: 1px solid rgba(174, 193, 255, 0.2);
+  border-radius: 16px;
+  color: #eef2ff;
+  background: rgba(31, 45, 80, 0.78);
+  box-shadow: 0 18px 38px rgba(4, 9, 25, 0.26);
+  backdrop-filter: blur(12px);
+  transition: transform 300ms ease;
+}
+
+.project-card:hover .sign-card--gesture {
+  transform: translateY(-5px) rotate(-3deg);
+}
+
+.project-card:hover .sign-card--text {
+  transform: translateY(5px) rotate(3deg);
+}
+
+.sign-card > span {
+  color: #9daed5;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+}
+
+.sign-card--gesture strong {
+  align-self: center;
+  margin-top: 6px;
+  font-size: 54px;
+  filter: drop-shadow(0 6px 12px rgba(108, 139, 255, 0.3));
+}
+
+.sign-card--text strong {
+  margin-top: 16px;
+  font-family: "Unbounded", sans-serif;
+  font-size: 14px;
+}
+
+.sign-card--text i {
+  width: 100%;
+  height: 4px;
+  margin-top: 8px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #8b9cff, rgba(139, 156, 255, 0.16));
+}
+
+.sign-card--text i:last-child {
+  width: 68%;
+  margin-top: 5px;
+}
+
+.sign-arrow {
+  color: #a7b3ff;
+  font-size: 23px;
+  animation: sign-arrow-pulse 1.8s ease-in-out infinite;
+}
+
+.sign-orbit {
+  position: absolute;
+  border: 1px solid rgba(160, 176, 255, 0.12);
+  border-radius: 50%;
+}
+
+.sign-orbit--one {
+  width: 280px;
+  height: 150px;
+  transform: rotate(-20deg);
+}
+
+.sign-orbit--two {
+  width: 220px;
+  height: 250px;
+  transform: rotate(28deg);
+}
+
 .project-title {
   display: flex;
   align-items: center;
@@ -1022,6 +1120,10 @@ footer {
 
 @keyframes sun-pulse {
   50% { transform: scale(1.08); }
+}
+
+@keyframes sign-arrow-pulse {
+  50% { opacity: 0.5; transform: translateX(4px); }
 }
 
 .cta {
