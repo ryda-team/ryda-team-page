@@ -1,0 +1,44 @@
+{
+  "id": "dier",
+  "title": {
+    "ru": "Диер",
+    "en": "Dier"
+  },
+  "description": {
+    "ru": "Диер окончил Mohirdev и пишет бэкенд. В личных проектах он разбирает две знакомые задачи: как подогнать резюме под вакансию и как следить за решёнными задачами сразу на нескольких платформах.\n\n«I love art! Write the code. Write the code with me. Write code better(I use Linux btw)»",
+    "en": "A Mohirdev graduate, Dier develops backend services. His personal projects tackle two everyday problems: tailoring a résumé to a vacancy and keeping track of coding practice across several platforms.\n\n“I love art! Write the code. Write the code with me. Write code better(I use Linux btw)”"
+  },
+  "subtitle": {
+    "ru": "Backend-разработчик · выпускник Mohirdev",
+    "en": "Backend developer · Mohirdev graduate"
+  },
+  "images": [
+    "/media/members/dier.webp"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/zephyrPr1me"
+    },
+    {
+      "label": "Telegram",
+      "url": "https://t.me/blessedegenerade"
+    }
+  ],
+  "tags": [
+    "Python",
+    "FastAPI",
+    "TypeScript",
+    "Linux"
+  ],
+  "roleIds": [
+    "backend"
+  ],
+  "memberIds": [],
+  "eventIds": [],
+  "nickname": "arthas (zephyr)",
+  "instructions": {
+    "ru": "",
+    "en": ""
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "cars-rental-app",
+  "title": {
+    "ru": "Cars Rental App",
+    "en": "Cars Rental App"
+  },
+  "description": {
+    "ru": "Кроссплатформенная CRM-система для автоматизации автопроката и управления автопарком. Интерактивный календарь-шахматка (диаграмма Ганта) показывает бронирования, водителей и занятость автомобилей в реальном времени. Система позволяет вести карточки машин с госномерами и регионами, базу водителей с документами, учитывать доходы и локально разбирать PDF-выписки Сбербанка для сверки платежей.",
+    "en": "A cross-platform CRM for car rental and fleet management. An interactive Gantt-style booking calendar displays drivers, bookings and availability. The app manages vehicle records and registration plates, driver records and documents, revenue, and local parsing of Sberbank PDF statements to reconcile payments."
+  },
+  "subtitle": {
+    "ru": "CRM для автопроката",
+    "en": "Car rental CRM"
+  },
+  "images": [
+    "/media/projects/cars-rental-app/1.webp",
+    "/media/projects/cars-rental-app/2.webp",
+    "/media/projects/cars-rental-app/3.webp",
+    "/media/projects/cars-rental-app/4.webp",
+    "/media/projects/cars-rental-app/5.webp"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/alisher2011ali-netizen/Cars-Rental-App"
+    }
+  ],
+  "tags": [
+    "Python",
+    "Flet (Flutter)",
+    "SQLAlchemy",
+    "SQLite",
+    "PostgreSQL"
+  ],
+  "roleIds": [],
+  "memberIds": [
+    "alisher"
+  ],
+  "eventIds": [
+    "engineers-of-future",
+    "lecodes-cars"
+  ],
+  "nickname": "",
+  "instructions": {
+    "ru": "",
+    "en": ""
+  }
+}

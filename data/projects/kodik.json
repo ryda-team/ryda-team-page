@@ -1,0 +1,50 @@
+{
+  "id": "kodik",
+  "title": {
+    "ru": "Kodik README AI Copilot",
+    "en": "Kodik README AI Copilot"
+  },
+  "description": {
+    "ru": "Kodik просматривает исходники, манифесты и историю Git, чтобы собрать черновик README со стеком проекта и инструкциями по запуску. Для генерации можно выбрать ИИ-модель или локальные шаблоны. Утилита работает в терминале и через веб-интерфейс.",
+    "en": "Kodik reads source files, manifests and Git history to draft a README with the project stack and startup instructions. Authors can use an AI model or local templates, either from the terminal or through a web interface."
+  },
+  "subtitle": {
+    "ru": "Генератор README",
+    "en": "README generator"
+  },
+  "images": [
+    "/media/projects/kodik/1.webp",
+    "/media/projects/kodik/2.webp"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Veterno/Kodik-README-AI-COP"
+    },
+    {
+      "label": "YouTube · Story",
+      "url": "https://youtu.be/gMCew0qJ4MU?si=m5S4h4R9ykDQo1gq"
+    },
+    {
+      "label": "YouTube · Demo",
+      "url": "https://youtu.be/48FXOrRbU4Y?si=CBFPnIk5yLS2FwgM"
+    }
+  ],
+  "tags": [
+    "JavaScript",
+    "Node.js",
+    "CLI"
+  ],
+  "roleIds": [],
+  "memberIds": [
+    "aleks"
+  ],
+  "eventIds": [
+    "kodik"
+  ],
+  "nickname": "",
+  "instructions": {
+    "ru": "В папке проекта выполните npx kodik-readme-ai. Инструкции для веб-интерфейса и локальных моделей есть в README.",
+    "en": "In the project directory, run npx kodik-readme-ai. The README covers web mode and local models."
+  }
+}

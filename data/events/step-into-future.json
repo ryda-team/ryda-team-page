@@ -1,0 +1,28 @@
+{
+  "id": "step-into-future",
+  "title": {
+    "ru": "Шаг в будущее",
+    "en": "Step into the Future"
+  },
+  "description": {
+    "ru": "Участник от RYDA Team — Алекс.",
+    "en": "Aleks took part as a member of RYDA Team."
+  },
+  "subtitle": {
+    "ru": "Научное мероприятие",
+    "en": "Science event"
+  },
+  "images": [],
+  "links": [],
+  "tags": [],
+  "roleIds": [],
+  "memberIds": [
+    "aleks"
+  ],
+  "eventIds": [],
+  "nickname": "",
+  "instructions": {
+    "ru": "",
+    "en": ""
+  }
+}

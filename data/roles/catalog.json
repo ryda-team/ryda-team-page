@@ -1,0 +1,6 @@
+{
+  "founder": {"ru":"Основатель","en":"Founder"},
+  "fullstack": {"ru":"Fullstack-разработчик","en":"Fullstack developer"},
+  "backend": {"ru":"Backend-разработчик","en":"Backend developer"},
+  "developer": {"ru":"Разработчик","en":"Developer"}
+}

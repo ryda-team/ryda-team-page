@@ -1,0 +1,28 @@
+{
+  "id": "lct-2026",
+  "title": {
+    "ru": "ЛЦТ 2026",
+    "en": "Leaders of Digital Transformation 2026"
+  },
+  "description": {
+    "ru": "Участник от RYDA Team — Алекс.",
+    "en": "Aleks took part as a member of RYDA Team."
+  },
+  "subtitle": {
+    "ru": "Конкурс",
+    "en": "Competition"
+  },
+  "images": [],
+  "links": [],
+  "tags": [],
+  "roleIds": [],
+  "memberIds": [
+    "aleks"
+  ],
+  "eventIds": [],
+  "nickname": "",
+  "instructions": {
+    "ru": "",
+    "en": ""
+  }
+}

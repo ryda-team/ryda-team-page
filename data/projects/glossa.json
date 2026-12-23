@@ -1,0 +1,53 @@
+{
+  "id": "glossa",
+  "title": {
+    "ru": "Glossa",
+    "en": "Glossa"
+  },
+  "description": {
+    "ru": "Наведите камеру на жест, чтобы получить перевод, или начните с уроков и следите за своим прогрессом. В Glossa собраны 160 заданий, 144 учебных видео и словарь на 72 слова. Для обучения модели команда использовала 20 000 видеозаписей.",
+    "en": "Point the camera at a sign to see its translation, or start with lessons and track your progress. Glossa includes 160 exercises, 144 learning videos and a 72-word dictionary. The team trained its recognition model on 20,000 videos."
+  },
+  "subtitle": {
+    "ru": "Русский жестовый язык",
+    "en": "Russian Sign Language"
+  },
+  "images": [
+    "/media/projects/glossa/1.webp",
+    "/media/projects/glossa/2.webp",
+    "/media/projects/glossa/3.webp"
+  ],
+  "links": [
+    {
+      "label": "Glossa · LeCodes",
+      "url": "https://store.le.codes/ub8e2f95f94/rzhya"
+    },
+    {
+      "label": "LeCodes · Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.letary.lecodes"
+    },
+    {
+      "label": "LeCodes · App Store",
+      "url": "https://apps.apple.com/ru/app/lecodes/id6755405013"
+    }
+  ],
+  "tags": [
+    "РЖЯ / RSL",
+    "Computer Vision",
+    "LeCodes"
+  ],
+  "roleIds": [],
+  "memberIds": [
+    "aleks",
+    "akim"
+  ],
+  "eventIds": [
+    "lecodes",
+    "vsosh"
+  ],
+  "nickname": "",
+  "instructions": {
+    "ru": "Установите LeCodes из Google Play или App Store. Откройте раздел «Приложения», введите Glossa в поиске, откройте карточку и нажмите «Запустить». Перейти к карточке можно и по ссылке Glossa · LeCodes.",
+    "en": "Install LeCodes from Google Play or the App Store. Open Apps, search for Glossa, select its listing and tap Launch. You can also use the Glossa · LeCodes link to open its listing."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "lecodes",
+  "title": {
+    "ru": "LeCodes",
+    "en": "LeCodes"
+  },
+  "description": {
+    "ru": "Алекс участвовал в хакатоне LeCodes. Среди проектов команды, представленных на хакатоне, — Glossa.",
+    "en": "Aleks took part in the LeCodes hackathon. Glossa was one of the projects the team presented there."
+  },
+  "subtitle": {
+    "ru": "Хакатон",
+    "en": "Hackathon"
+  },
+  "images": [],
+  "links": [],
+  "tags": [],
+  "roleIds": [],
+  "memberIds": [
+    "aleks"
+  ],
+  "eventIds": [],
+  "nickname": "",
+  "instructions": {
+    "ru": "",
+    "en": ""
+  }
+}

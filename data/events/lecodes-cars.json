@@ -1,0 +1,28 @@
+{
+  "id": "lecodes-cars",
+  "title": {
+    "ru": "Хакатон lé.codes",
+    "en": "lé.codes hackathon"
+  },
+  "description": {
+    "ru": "Cars Rental App стала основой идеи и архитектуры решения Алишера на хакатоне.",
+    "en": "Cars Rental App provided the main idea and architecture of Alisher’s hackathon solution."
+  },
+  "subtitle": {
+    "ru": "Хакатон",
+    "en": "Hackathon"
+  },
+  "images": [],
+  "links": [],
+  "tags": [],
+  "roleIds": [],
+  "memberIds": [
+    "alisher"
+  ],
+  "eventIds": [],
+  "nickname": "",
+  "instructions": {
+    "ru": "",
+    "en": ""
+  }
+}

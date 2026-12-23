@@ -1,0 +1,28 @@
+{
+  "id": "vsosh",
+  "title": {
+    "ru": "ВсОШ · региональный этап",
+    "en": "Russian National Olympiad · regional stage"
+  },
+  "description": {
+    "ru": "Алекс участвовал в региональном этапе ВсОШ по информатике и технологии.",
+    "en": "Aleks took part in the regional informatics and technology competitions."
+  },
+  "subtitle": {
+    "ru": "Олимпиада",
+    "en": "Olympiad"
+  },
+  "images": [],
+  "links": [],
+  "tags": [],
+  "roleIds": [],
+  "memberIds": [
+    "aleks"
+  ],
+  "eventIds": [],
+  "nickname": "",
+  "instructions": {
+    "ru": "",
+    "en": ""
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "engineers-of-future",
+  "title": {
+    "ru": "Инженеры будущего",
+    "en": "Engineers of the Future"
+  },
+  "description": {
+    "ru": "Алишер представил Cars Rental App на научно-практической конференции.",
+    "en": "Alisher presented Cars Rental App at the scientific and practical conference."
+  },
+  "subtitle": {
+    "ru": "Научно-практическая конференция",
+    "en": "Scientific conference"
+  },
+  "images": [],
+  "links": [],
+  "tags": [],
+  "roleIds": [],
+  "memberIds": [
+    "alisher"
+  ],
+  "eventIds": [],
+  "nickname": "",
+  "instructions": {
+    "ru": "",
+    "en": ""
+  }
+}

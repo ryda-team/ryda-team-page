@@ -1,0 +1,49 @@
+{
+  "id": "alisher",
+  "title": {
+    "ru": "Эргешов Алишер",
+    "en": "Alisher Ergeshov"
+  },
+  "description": {
+    "ru": "Занимаюсь разработкой на Python: проектирую архитектуру приложений, работаю с базами данных (SQLAlchemy), создаю кроссплатформенные интерфейсы на Flet. Участвую в хакатонах и научно-практических конференциях, развиваю собственные пет-проекты. Также с RYDA Team работал над закрытым бизнес-проектом, подробности которого не раскрываются.",
+    "en": "I develop Python applications, design their architecture, work with databases (SQLAlchemy), and build cross-platform interfaces with Flet. I take part in hackathons and scientific conferences, build personal projects, and worked with RYDA Team on a confidential business project."
+  },
+  "subtitle": {
+    "ru": "Python / Backend-разработчик",
+    "en": "Python / Backend developer"
+  },
+  "images": [
+    "/media/members/alisher.webp"
+  ],
+  "links": [
+    {
+      "label": "Telegram",
+      "url": "https://t.me/si_zin_pin1989"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/alisher2011ali-netizen"
+    },
+    {
+      "label": "YouTube",
+      "url": "https://youtube.com/@abdullah_427"
+    }
+  ],
+  "tags": [
+    "Python",
+    "Flet",
+    "SQLAlchemy",
+    "SQLite",
+    "PostgreSQL"
+  ],
+  "roleIds": [
+    "backend"
+  ],
+  "memberIds": [],
+  "eventIds": [],
+  "nickname": "terminator228",
+  "instructions": {
+    "ru": "",
+    "en": ""
+  }
+}

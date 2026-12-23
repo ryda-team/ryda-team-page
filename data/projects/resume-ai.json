@@ -1,0 +1,43 @@
+{
+  "id": "resume-ai",
+  "title": {
+    "ru": "Resume AI Insight",
+    "en": "Resume AI Insight"
+  },
+  "description": {
+    "ru": "Загрузите PDF, TXT или вставьте текст резюме. Resume AI Insight сравнит его с описанием вакансии и подскажет, какие пункты стоит уточнить. За анализ отвечает сервис на FastAPI, а выбор модели и просмотр рекомендаций доступны в интерфейсе на Next.js.",
+    "en": "Upload a PDF or TXT file, or paste your résumé. Resume AI Insight compares it with a job description and suggests details to clarify. A FastAPI service handles the analysis, while a Next.js interface lets you choose a model and read its suggestions."
+  },
+  "subtitle": {
+    "ru": "Бета · анализ резюме",
+    "en": "Beta · résumé review"
+  },
+  "images": [
+    "/media/projects/resume-ai/1.webp",
+    "/media/projects/resume-ai/2.webp",
+    "/media/projects/resume-ai/3.webp",
+    "/media/projects/resume-ai/4.webp"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/zephyrPr1me/resume-ai"
+    }
+  ],
+  "tags": [
+    "Python",
+    "FastAPI",
+    "Next.js",
+    "TypeScript"
+  ],
+  "roleIds": [],
+  "memberIds": [
+    "dier"
+  ],
+  "eventIds": [],
+  "nickname": "",
+  "instructions": {
+    "ru": "Для локального запуска нужны uv, Python 3.12+, Node.js 20+ и ключ OpenRouter. Добавьте OPENROUTER_API_KEY в .env, выполните make setup и make dev, затем откройте localhost:3000.",
+    "en": "To run locally, install uv, Python 3.12+ and Node.js 20+. Set OPENROUTER_API_KEY in .env, run make setup and make dev, then open localhost:3000."
+  }
+}

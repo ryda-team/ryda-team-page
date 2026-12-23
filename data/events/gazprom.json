@@ -1,0 +1,28 @@
+{
+  "id": "gazprom",
+  "title": {
+    "ru": "Газпром",
+    "en": "Gazprom"
+  },
+  "description": {
+    "ru": "Участник от RYDA Team — Алекс.",
+    "en": "Aleks took part as a member of RYDA Team."
+  },
+  "subtitle": {
+    "ru": "Участие",
+    "en": "Participation"
+  },
+  "images": [],
+  "links": [],
+  "tags": [],
+  "roleIds": [],
+  "memberIds": [
+    "aleks"
+  ],
+  "eventIds": [],
+  "nickname": "",
+  "instructions": {
+    "ru": "",
+    "en": ""
+  }
+}

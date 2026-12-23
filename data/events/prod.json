@@ -1,0 +1,28 @@
+{
+  "id": "prod",
+  "title": {
+    "ru": "PROD",
+    "en": "PROD"
+  },
+  "description": {
+    "ru": "Участник от RYDA Team — Алекс.",
+    "en": "Aleks took part as a member of RYDA Team."
+  },
+  "subtitle": {
+    "ru": "Олимпиада",
+    "en": "Olympiad"
+  },
+  "images": [],
+  "links": [],
+  "tags": [],
+  "roleIds": [],
+  "memberIds": [
+    "aleks"
+  ],
+  "eventIds": [],
+  "nickname": "",
+  "instructions": {
+    "ru": "",
+    "en": ""
+  }
+}

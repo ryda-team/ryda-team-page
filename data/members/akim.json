@@ -1,0 +1,45 @@
+{
+  "id": "akim",
+  "title": {
+    "ru": "Аким",
+    "en": "Akim"
+  },
+  "description": {
+    "ru": "Аким основал RYDA Team. Пишет серверный код и собирает приложения целиком. Вместе с Алексом разработал Glossa — приложение, где можно выучить жест, показать его в камеру и проверить себя.",
+    "en": "Akim founded RYDA Team. His work spans backend services and fullstack applications. With Aleks, he built Glossa, where learners can study a sign, show it to their camera and check their progress."
+  },
+  "subtitle": {
+    "ru": "Основатель · Fullstack и Backend",
+    "en": "Founder · Fullstack and Backend"
+  },
+  "images": [
+    "/media/members/akim.webp"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/sdqsz"
+    },
+    {
+      "label": "Telegram",
+      "url": "https://t.me/sdqszX"
+    }
+  ],
+  "tags": [
+    "Python",
+    "C#",
+    "C++"
+  ],
+  "roleIds": [
+    "founder",
+    "fullstack",
+    "backend"
+  ],
+  "memberIds": [],
+  "eventIds": [],
+  "nickname": "sdqsz",
+  "instructions": {
+    "ru": "",
+    "en": ""
+  }
+}

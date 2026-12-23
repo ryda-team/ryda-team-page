@@ -1,0 +1,42 @@
+{
+  "id": "cp-tracker",
+  "title": {
+    "ru": "CP Tracker",
+    "en": "CP Tracker"
+  },
+  "description": {
+    "ru": "Один экран для задач с LeetCode, Codewars и Codeforces. Отмечайте решённые задачи и смотрите, как меняются общая статистика и прогресс на каждой площадке. Отметки сохраняются в браузере между тренировками.",
+    "en": "Keep LeetCode, Codewars and Codeforces practice on one dashboard. Mark completed problems to update your overall totals and platform-by-platform charts. The browser remembers your progress between sessions."
+  },
+  "subtitle": {
+    "ru": "Альфа · AlgoTracker",
+    "en": "Alpha · AlgoTracker"
+  },
+  "images": [
+    "/media/projects/cp-tracker/1.webp",
+    "/media/projects/cp-tracker/2.webp",
+    "/media/projects/cp-tracker/3.webp"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/zephyrPr1me/AlgoTracker"
+    }
+  ],
+  "tags": [
+    "JavaScript",
+    "Chart.js",
+    "Tailwind CSS",
+    "localStorage"
+  ],
+  "roleIds": [],
+  "memberIds": [
+    "dier"
+  ],
+  "eventIds": [],
+  "nickname": "",
+  "instructions": {
+    "ru": "Скачайте репозиторий AlgoTracker, в его каталоге выполните npx http-server -p 3000 и откройте localhost:3000.",
+    "en": "Download the AlgoTracker repository, run npx http-server -p 3000 in its directory, then open localhost:3000."
+  }
+}

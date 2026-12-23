@@ -1,0 +1,51 @@
+{
+  "id": "aleks",
+  "title": {
+    "ru": "Aleks",
+    "en": "Aleks"
+  },
+  "description": {
+    "ru": "Алекс создал сайт команды и Kodik README AI Copilot. Вместе с Акимом работает над Glossa. О себе говорит коротко: «Просто разработчик, Говноангуляр 228 - кто понял тот понял».",
+    "en": "Aleks created the team website and Kodik README AI Copilot, and built Glossa with Akim. He describes himself with an Angular in-joke: “Just a developer. Shit Angular 228 — if you know, you know.”"
+  },
+  "subtitle": {
+    "ru": "Разработчик · автор сайта RYDA",
+    "en": "Developer · creator of the RYDA website"
+  },
+  "images": [
+    "/media/members/aleks.webp"
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Veterno"
+    },
+    {
+      "label": "Telegram",
+      "url": "https://t.me/Fishiuy"
+    },
+    {
+      "label": "YouTube",
+      "url": "https://youtube.com/@veterno-k5i?si=sglI9vOyaXdJGyMp"
+    },
+    {
+      "label": "Telegram · Veterno",
+      "url": "https://t.me/Veterno228"
+    }
+  ],
+  "tags": [
+    "JavaScript",
+    "TypeScript",
+    "Web"
+  ],
+  "roleIds": [
+    "developer"
+  ],
+  "memberIds": [],
+  "eventIds": [],
+  "nickname": "Fishiuy / Veterno",
+  "instructions": {
+    "ru": "",
+    "en": ""
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "gaz-yamz",
+  "title": {
+    "ru": "Конференция ГАЗ и ЯМЗ",
+    "en": "GAZ and YaMZ conference"
+  },
+  "description": {
+    "ru": "Алекс принял участие в конференции, которую проводили заводы ГАЗ и ЯМЗ.",
+    "en": "Aleks attended a conference held by the GAZ and YaMZ plants."
+  },
+  "subtitle": {
+    "ru": "Конференция",
+    "en": "Conference"
+  },
+  "images": [],
+  "links": [],
+  "tags": [],
+  "roleIds": [],
+  "memberIds": [
+    "aleks"
+  ],
+  "eventIds": [],
+  "nickname": "",
+  "instructions": {
+    "ru": "",
+    "en": ""
+  }
+}
